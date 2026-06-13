@@ -4,7 +4,7 @@ export default function Home() {
       <div className="w-full max-w-md">
         <div className="mb-8 text-center">
           <h1 className="text-2xl font-bold tracking-tight text-zinc-900">
-            무료 자료 받기
+            문의사항 남기기
           </h1>
           <p className="mt-2 text-sm text-zinc-500">
             아래 정보를 입력하시면 이메일로 자료를 보내드립니다.
@@ -22,6 +22,7 @@ export default function Home() {
             <input
               id="name"
               type="text"
+              required
               placeholder="홍길동"
               className="w-full rounded-lg border border-zinc-300 px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10"
             />
@@ -37,6 +38,7 @@ export default function Home() {
             <input
               id="email"
               type="email"
+              required
               placeholder="hong@example.com"
               className="w-full rounded-lg border border-zinc-300 px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10"
             />
@@ -52,6 +54,7 @@ export default function Home() {
             <input
               id="phone"
               type="tel"
+              required
               placeholder="010-0000-0000"
               className="w-full rounded-lg border border-zinc-300 px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10"
             />
